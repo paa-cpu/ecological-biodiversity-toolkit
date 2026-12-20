@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Ecological Biodiversity Toolkit"
+type: software
+
+authors:
+  - family-names: Mensah
+    given-names: David Kodjo
+    affiliation: "Kwame Nkrumah University of Science and Technology, Ghana"
+
+abstract: "An open-source R toolkit for ecological data analysis, biodiversity assessment, habitat comparison, species composition analysis, and reproducible scientific research."
+
+license: MIT
+
+repository-code: "https://github.com/paa-cpu/ecological-biodiversity-toolkit"
+
+keywords:
+  - Ecology
+  - Biodiversity
+  - Conservation
+  - Grass species
+  - Species richness
+  - Shannon diversity
+  - Ecological statistics
+  - R programming
+  - Open science
+  - Reproducible research
