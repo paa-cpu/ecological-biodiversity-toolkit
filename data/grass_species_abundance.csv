@@ -1,0 +1,21 @@
+Species,Habitat,Quadrat,Abundance
+Cynodon dactylon,Grassland,Q01,25
+Eleusine indica,Grassland,Q01,18
+Imperata cylindrica,Grassland,Q01,12
+Panicum maximum,Grassland,Q01,30
+Paspalum conjugatum,Grassland,Q01,15
+Cynodon dactylon,Woodland,Q02,10
+Eleusine indica,Woodland,Q02,8
+Imperata cylindrica,Woodland,Q02,20
+Panicum maximum,Woodland,Q02,35
+Paspalum conjugatum,Woodland,Q02,12
+Cynodon dactylon,Disturbed,Q03,40
+Eleusine indica,Disturbed,Q03,32
+Imperata cylindrica,Disturbed,Q03,15
+Panicum maximum,Disturbed,Q03,8
+Paspalum conjugatum,Disturbed,Q03,5
+Cynodon dactylon,Wetland,Q04,8
+Eleusine indica,Wetland,Q04,5
+Imperata cylindrica,Wetland,Q04,12
+Panicum maximum,Wetland,Q04,22
+Paspalum conjugatum,Wetland,Q04,45
